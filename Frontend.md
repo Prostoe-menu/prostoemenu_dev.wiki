@@ -1,0 +1,1 @@
+[Распределение компонентов на странице добавления рецепта](https://docs.google.com/presentation/d/13sNHqPJcoHVBjs_0SHz2Pes3x5wcL-jsu4tZuqFMz88/edit#slide=id.p)
