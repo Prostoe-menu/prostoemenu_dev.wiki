@@ -1,11 +1,11 @@
-### [Спецификация проекта "Простое меню"](https://docs.google.com/document/d/1EAHJXKco3PPT-t14BqZVDsxp0XDvxog-EOC-9eHgdFU/edit?usp=sharing)
+### Спецификация проекта "Простое меню"
 Содержит: 
 * перечень элементов и сервисов приложения;
 * пользовательские истории;
 * бизнес-требования;
 * use cases;
 * требования к MVP.  
-
+[Спецификация проекта](https://docs.google.com/document/d/1EAHJXKco3PPT-t14BqZVDsxp0XDvxog-EOC-9eHgdFU/edit?usp=sharing)
 
 [Требования к главной странице](https://docs.google.com/document/d/1w4z6TS9__g1xcQCczMqUT61IMj6aHMNs3vtIyXQKlDk/edit)
 
