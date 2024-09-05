@@ -13,3 +13,4 @@
 [Требования к странице добавления рецепта](https://disk.yandex.ru/i/g7bxvmjFtpeccw)
 
 [Требования к MVP](https://disk.yandex.ru/i/Up380cmzvsNX5g)
+[Список эндпоинтов](https://docs.google.com/spreadsheets/d/1loWy8xdAvTOcCcmi_urlOSAmfgV9d4lf/edit?usp=sharing&ouid=107445214445069268581&rtpof=true&sd=true)
