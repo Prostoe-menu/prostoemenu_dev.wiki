@@ -14,3 +14,5 @@
 [Требования к MVP](https://disk.yandex.ru/i/Up380cmzvsNX5g)
 
 [Список эндпоинтов](https://docs.google.com/spreadsheets/d/1loWy8xdAvTOcCcmi_urlOSAmfgV9d4lf/edit?usp=sharing&ouid=107445214445069268581&rtpof=true&sd=true)
+
+[2025_MVP _1.1_Простое меню Требования к функциональности проекта. WEB.](https://docs.google.com/document/d/1pVEGStCs3ZoNK0s2jYyVL1Hvmh7Xhvs6KVLKSK-sehQ/edit?tab=t.0)
